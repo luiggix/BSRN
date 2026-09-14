@@ -1,0 +1,95 @@
+¿Qué es bsrn?
+Es el repositorio donde se encuentra la aplicacion bsrn_igf.
+Un visualizador de datos solarimetricos obtenidos en la estación 
+de monitoreo ubicada en Selegua,México dde aceurdo a los estándares 
+establecidos por la Baseline Surface Radiation Network (BSRN).
+
+Objetivo:
+El objetivo de la aplicación BSRN_igf es crear una herramienta de divulgación 
+que permite la visualizacion e interacción de los datos obtenidos a través del 
+Instituto de geofísica (UNAM), donde se brindan herramientas de consulta
+y de interfaz gráfica.
+
+Alcance de la aplicación: 
+La aplicación permite.
+    *Importar datos a través de un CSV
+    *Procesar fechas y horas 
+    *Conversión de temperaturas
+     
+    *Filtrar información
+    *Visualizar datos 
+    *Cosultar tablas
+    *Exportar resultados
+    *Creación de multiples consultas 
+    *Maximizar gráficos y gráficos de navegador 
+    *Interaccion con gráficas mediante hover,zoom y desplazamiento 
+
+La aplicación no permite:
+    *Obtención directa de datos desde sensores
+    *Corrección de errores de medición 
+    *Modelado avanzado
+    *Edición y modificacion de base de datos de manera remota 
+
+
+Construcción de  la aplicación 
+
+Python          Lenguaje principal
+CustomTkinter   Interfaz gráfica 
+Pandas          Manipulación de datos 
+Numpy           Operaciones numéricas 
+Matplotlib      Gráficos
+tksheet         Tablas 
+Tkinter         Componentes de la interfaz
+Pyinstaller     Generación de ejecutable 
+Plotly          Gráfica de navegador 
+
+Arquitectura del sistema: 
+
+                 ┌──────────────────┐
+                 │     Usuario      │
+                 └────────┬─────────┘
+                          │
+                          ▼
+                ┌─────────────────────┐
+                │   Interfaz gráfica  │
+                │    CustomTkinter    │
+                └─────────┬───────────┘
+                          │
+             ┌────────────┼────────────┐
+             ▼            ▼            ▼
+        ┌─────────┐ ┌──────────┐ ┌──────────┐
+        │ Filtros │ │  Tabla   │ │ Gráfica  │
+        └────┬────┘ └────┬─────┘ └────┬─────┘
+             │           │            │
+             └───────────┼────────────┘
+                         ▼
+                ┌─────────────────┐
+                │ Procesamiento   │
+                │     Pandas      │
+                └────────┬────────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ Archivo CSV     │
+                └─────────────────┘
+
+
+Instalacion y ejecución 
+
+1. Clonar el repositorio mediante el comando 
+
+git clone https://github.com/erick-cast/bsrn.git
+
+2. Creación de entorno e instalación de librerias
+
+python -m venv venv
+venv/Scripts/activate
+
+pip install -r requirements.txt
+
+3. Ejecución del código 
+
+python aplicacion.py
+
+
+
