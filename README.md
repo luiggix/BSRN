@@ -10,5 +10,10 @@ y son accesibles a través de la [BSRN](https://bsrn.awi.de/).
 El presente software realiza una visualización de los datos generados por una estación de monitores del Instituto de Geofísica de la UNAM ubicada en Chiapas.
 Se basa en varias bibliotecas de Python y corre localmente. Se puede instalar y configurar fácilmente usando las herramientas de UV.
 
+**Autores.**
+* Erick Yale Castañeda López, Estudiante de Física, Facultad de Ciencias, UNAM.
+* Dr. Luis Miguel de la Cruz Salas, Instituto de Geofísica, UNAM.
+* Dr. Roberto Bonifaz Alfonso, Instituto de Geofísica, UNAM.
+
 
 
